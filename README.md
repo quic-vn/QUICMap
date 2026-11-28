@@ -4,6 +4,8 @@ QUICMap contains scripts, input data, and analysis notebooks for scanning and an
 
 The repository stores source code, small input lists, notebooks, and summary statistics. Large generated data is intentionally ignored and must be recreated locally.
 
+For the study's handshake criteria, counting unit, hostname inputs and interpretation of negotiated features, see [Measurement processing](docs/measurement-processing.md).
+
 ## Repository Layout
 
 - `ipv4/`: IPv4 scan pipeline, input lists, enrichment code, and analysis code.
